@@ -35,8 +35,8 @@ Code repository for the FPGA '26 paper [Hardware Accelerated FPGA Divide-and-Con
 - Run `make bit` to generate the bitstream of the benchmark to be used by the physical accelerator or the RTL simulation
 - Run `make rtlsim` to run the RTL simulation of the systolic placer and to validate its trace
 - Run `make diff_trace` to compare the trace files between the behavioral simulation and the RTL simulation
-- Run `make route pysim` to route the design placed by the behavioral simulator
-- Run `make route rtlsim` to route the design placed by the RTL simulator
+- Run `make route_pysim` to route the design placed by the behavioral simulator
+- Run `make route_rtlsim` to route the design placed by the RTL simulator
 - Run `make vtr` to place and route the benchmark blif with VTR
 
 ## Quickstart (Versal)
